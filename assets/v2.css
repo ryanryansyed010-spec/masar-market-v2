@@ -309,3 +309,43 @@ body{
   .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
   .card{padding:12px}
 }
+
+
+/* ---------- ضبط الحاويات والتفاصيل ---------- */
+.catalog{max-width:var(--v2-max); margin:0 auto; padding:38px 18px 0}
+.search, .chips, .sort-row, .grid, .search-hint{max-width:100%}
+.search{padding:13px 18px}
+.chips{padding:14px 0 6px; gap:8px}
+.sort-row{margin:10px 0 16px}
+.card-title{min-height:3em}
+.cover{justify-content:flex-start; align-items:stretch; padding:14px}
+.cover-title{
+  margin-top:auto; text-align:start; font-size:14.5px;
+  background:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.45));
+  padding:26px 0 2px;
+}
+.cover-brand{bottom:10px; inset-inline-start:14px; inset-inline-end:auto; text-align:start}
+.cover .p-ico, .cover svg.ico, .cover .ico{
+  font-size:30px; line-height:1; margin-bottom:6px;
+}
+.flash-badge{align-self:flex-start; margin:0 0 2px}
+.card-foot{padding-top:12px}
+.card .cta .add{min-width:64px; justify-content:center}
+.empty, .more{margin-top:18px}
+
+/* عروض ومميزات: نفس عرض الصفحة */
+.offers, .features{max-width:var(--v2-max); margin-inline:auto}
+.features{padding-inline:18px}
+@media (min-width:640px){
+  .catalog{padding:44px 24px 0}
+  .features{padding-inline:24px}
+}
+
+/* أيقونة المنتج على الغلاف: أكبر وأوضح */
+.cover-icon{
+  display:block; font-size:34px; line-height:1; margin:4px 0 0;
+  filter:drop-shadow(0 6px 12px rgba(0,0,0,.35));
+  transition:transform .45s cubic-bezier(.2,.7,.3,1);
+}
+.card:hover .cover-icon{transform:translateY(-3px) scale(1.06)}
+.cover .sold{top:12px; inset-inline-end:auto; inset-inline-start:12px; background:rgba(0,0,0,.55)}
