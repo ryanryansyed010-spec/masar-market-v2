@@ -349,3 +349,10 @@ body{
 }
 .card:hover .cover-icon{transform:translateY(-3px) scale(1.06)}
 .cover .sold{top:12px; inset-inline-end:auto; inset-inline-start:12px; background:rgba(0,0,0,.55)}
+
+/* تايلات البانر: طبق منتج مصغّر */
+.htile{display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start; padding:16px; gap:2px}
+.htile i{font-style:normal; font-size:34px; line-height:1; margin-bottom:auto; filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+.htile b{font-size:12px; font-weight:800; color:rgba(255,255,255,.9); letter-spacing:.01em}
+.htile-c b{color:#4a3f2c}
+.offers{padding-top:16px}
