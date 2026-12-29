@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- موقع ثابت (static) — بيستضاف على GitHub Pages. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مسار ماركت — معاينة التصميم الجديد</title>
+<meta name="description" content="مسار ماركت: بقالة ومنظفات وعناية وألبان وأجبان ومشروبات ومعلبات. توصيل لكل محافظات مصر والدفع عند الاستلام، والطلب على واتساب.">
+<meta name="theme-color" content="#fbf7f1" id="themeColor">
+<!-- معاينة اللينك على واتساب/فيسبوك/تويتر -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مسار ماركت">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://ryanryansyed010-spec.github.io/masar-market-v2/">
+<meta property="og:title" content="مسار ماركت — بقالة البيت لحد بابك">
+<meta property="og:description" content="بقالة، منظفات، عناية، ألبان وأجبان، مشروبات ومعلبات. اختار طلبك وابعته على واتساب، والدفع عند الاستلام. شحن لكل محافظات مصر.">
+<meta property="og:image" content="https://ryanryansyed010-spec.github.io/masar-market-v2/assets/og-image.jpg">
+<meta property="og:image:secure_url" content="https://ryanryansyed010-spec.github.io/masar-market-v2/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مسار ماركت — بقالة ومنظفات">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="مسار ماركت — بقالة البيت لحد بابك">
+<meta name="twitter:description" content="بقالة البيت لحد بابك. اطلب على واتساب، والدفع عند الاستلام.">
+<meta name="twitter:image" content="https://ryanryansyed010-spec.github.io/masar-market-v2/assets/og-image.jpg">
+<!-- الموقع مش للعامة: مفيش فهرسة في جوجل -->
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="googlebot" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c0552b'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Tahoma,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3Eم%3C/text%3E%3C/svg%3E">
+<script>
+  /* الوضع الليلي: بنحدد الثيم قبل ما الصفحة ترسم عشان ما يحصلش وميض */
+  (function () {
+    var t = "";
+    try { t = localStorage.getItem("mmarket_theme_v1") || ""; } catch (e) {}
+    if (t !== "dark" && t !== "light") {
+      t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+    }
+    document.documentElement.setAttribute("data-theme", t);
+  })();
+</script>
+<link rel="stylesheet" href="assets/styles.css?v=20261230b">
+<link rel="stylesheet" href="assets/v2.css?v=1">
+</head>
+<body>
+
+<!-- ===== الهيدر ===== -->
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top">
+      <span class="brand-mark" id="brandMark">م</span>
+      <span class="brand-txt">
+        <strong id="brandName">مسار</strong>
+        <small id="brandTag">بقالة ومنظفات ومستلزمات البيت</small>
+      </span>
+    </a>
+    <div class="hdr-actions">
+    <button class="icon-btn theme-btn" id="themeBtn" aria-label="الوضع الليلي" aria-pressed="false">
+      <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 14.7A8.7 8.7 0 0 1 9.3 3.4a8.7 8.7 0 1 0 11.3 11.3Z"/></svg>
+      <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.1M12 19.3v2.1M4.6 4.6 6 6M18 18l1.4 1.4M2.6 12h2.1M19.3 12h2.1M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+    </button>
+    <button class="track-btn" id="trackBtn" type="button" aria-label="تتبع الطلب" title="تتبع الطلب" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5h8v9h-8z"/><path d="M11.5 10.5h4l3 3v3h-7z"/><circle cx="6.5" cy="18.2" r="1.5"/><circle cx="16.5" cy="18.2" r="1.5"/></svg>
+      <span>تتبع</span>
+    </button>
+    <button class="cart-btn" id="cartBtn" aria-label="السلة">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z"/>
+        <path d="M9 7V5.6A3 3 0 0 1 12 3a3 3 0 0 1 3 2.6V7"/>
+      </svg>
+      <span class="cart-badge" id="cartBadge" hidden>0</span>
+    </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== البانر ===== -->
+  <section class="hero" id="banner">
+    <div class="hero-glow"></div>
+    <div class="hero-in">
+      <div class="hero-copy">
+        <p class="hero-eyebrow" id="heroEyebrow">متجر أونلاين</p>
+        <h1 id="heroTitle">أدوات منزلية تبدأ من 19 جنيه</h1>
+        <p class="hero-text" id="heroText"></p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#books" id="heroCta">اتفرج على المنتجات</a>
+          <span class="hero-chip" id="heroChip">شحن لكل محافظات مصر</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="htile htile-a"></span>
+        <span class="htile htile-b"></span>
+        <span class="htile htile-c"></span>
+      </div>
+    </div>
+    <div class="hero-meta" aria-hidden="true">
+      <span>توصيل لكل مصر</span><span>الدفع عند الاستلام</span><span>طلب على واتساب</span>
+    </div>
+  </section>
+
+  <!-- ===== العروض ===== -->
+  <section class="offers" id="offers" aria-label="عروض ومختارات"></section>
+
+  <!-- ===== شريط المميزات ===== -->
+  <section class="features" id="features"></section>
+
+  <!-- ===== صندوق المفاجآت (دفعة ٢) ===== -->
+  <section class="surprise" id="surprise" hidden></section>
+
+  <!-- ===== الأكثر مبيعًا + وصل حديثًا ===== -->
+  <section class="rails" id="rails" hidden></section>
+
+  <!-- ===== قوائم قراءة + اختيارات المتجر (دفعة ٢) ===== -->
+  <section class="lists" id="lists" hidden></section>
+  <section class="picks" id="picks" hidden></section>
+
+  <!-- ===== المنتجات ===== -->
+  <section class="catalog" id="books">
+    <div class="sec-head">
+      <div class="sec-eyebrow">المتجر</div>
+      <h2>المنتجات</h2>
+      <span class="sec-count" id="count">…</span>
+    </div>
+
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/>
+      </svg>
+      <input id="q" type="search" inputmode="search" placeholder="دوّر على منتج بالاسم…" autocomplete="off" aria-label="بحث عن منتج">
+      <button class="search-clear" id="qClear" aria-label="مسح البحث" hidden>&times;</button>
+    </div>
+
+    <p class="search-hint" id="searchHint">بحث ذكي: بيدوّر في الاسم والماركة والوصف والقسم — اكتب أكتر من كلمة لو عايز.</p>
+
+    <div class="chips" id="chips" role="tablist" aria-label="الأقسام"></div>
+
+    <div class="sort-row">
+      <label class="sort">
+        <span>ترتيب:</span>
+        <select id="sort" aria-label="ترتيب المنتجات">
+          <option value="default">الافتراضي</option>
+          <option value="cheap">الأرخص الأول</option>
+          <option value="pricey">الأغلى الأول</option>
+          <option value="name">الاسم</option>
+        </select>
+      </label>
+      <div class="sort-actions">
+        <button class="rand-btn" id="randBtn" type="button" aria-label="اقترح منتج عشوائي">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.6" cy="8.6" r="1.4" fill="currentColor" stroke="none"/><circle cx="15.4" cy="15.4" r="1.4" fill="currentColor" stroke="none"/><circle cx="15.4" cy="8.6" r="1.4" fill="currentColor" stroke="none"/><circle cx="8.6" cy="15.4" r="1.4" fill="currentColor" stroke="none"/></svg>
+          منتج عشوائي
+        </button>
+        <button class="ghost-btn" id="reset" hidden>مسح الفلتر</button>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>مفيش منتج بالاسم ده. جرّب كلمة تانية أو اختار قسم مختلف.</p>
+    <button class="more" id="more" hidden>عرض منتجات أكتر</button>
+  </section>
+
+  <!-- ===== إزاي تطلب ===== -->
+  <section class="block" id="how">
+    <h2>إزاي تطلب</h2>
+    <ul class="steps">
+      <li><span class="n">1</span><div><strong>اختار منتجاتك</strong><p>دوّر على المنتج أو اختار من القسم، واضغط «أضف للسلة».</p></div></li>
+      <li><span class="n">2</span><div><strong>راجع السلة</strong><p>زوّد أو قلّل الكمية، وشوف الإجمالي قبل ما تطلب.</p></div></li>
+      <li><span class="n">3</span><div><strong>اكتب بياناتك</strong><p>الاسم، رقم الموبايل، والعنوان بالتفصيل.</p></div></li>
+      <li><span class="n">4</span><div><strong>ابعت على واتساب</strong><p>زرار التأكيد بيفتح واتساب برسالة فيها منتجاتك والإجمالي وبياناتك. نرد عليك نأكد الطلب والشحن.</p></div></li>
+    </ul>
+    <p class="policy" id="policy"></p>
+  </section>
+
+  <!-- ===== تتبع الطلب ===== -->
+  <section class="block" id="track" hidden>
+    <h2>تتبع طلبك</h2>
+    <p class="block-text">اكتب رقم الأوردر (زي MKM-3889) ورقم الموبايل اللي طلبت بيه، ونقولك الطلب وصل لفين.</p>
+    <div class="track-form">
+      <div class="field"><label for="tNo">رقم الأوردر</label>
+        <input id="tNo" type="text" inputmode="text" placeholder="MKM-3889" autocomplete="off" spellcheck="false" dir="ltr"></div>
+      <div class="field"><label for="tPhone">رقم الموبايل</label>
+        <input id="tPhone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel" dir="ltr"></div>
+      <button class="btn btn-dark" type="button" id="tBtn">اعرف حالة الطلب</button>
+    </div>
+    <div class="track-out" id="tOut" hidden></div>
+  </section>
+
+  <!-- ===== تواصل ===== -->
+  <section class="block" id="contact">
+    <h2>تواصل</h2>
+    <p class="block-text">عندك سؤال عن منتج أو عن أوردر؟ كلمنا على واتساب أو اتصل بينا على طول.</p>
+    <div class="contact-actions">
+      <a class="btn btn-wa" id="waLink" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.9.52 3.68 1.44 5.2L2 22l5.1-1.6a9.8 9.8 0 0 0 4.94 1.34h.01c5.44 0 9.84-4.4 9.84-9.84C21.89 6.4 17.49 2 12.04 2Zm5.76 13.9c-.24.68-1.4 1.3-1.93 1.35-.5.05-.98.22-3.36-.7-2.86-1.12-4.68-4.05-4.82-4.24-.14-.2-1.15-1.53-1.15-2.92 0-1.39.73-2.07 1-2.35.26-.29.57-.36.77-.36l.55.01c.18 0 .42-.07.65.5.24.57.82 1.99.9 2.13.07.15.12.32.02.51-.1.2-.15.32-.3.49-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2 1.11.99 2.05 1.3 2.34 1.44.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.2-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.13.07.73-.17 1.41Z"/></svg>
+        واتساب
+      </a>
+      <a class="btn btn-ghost" id="telLink">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.5 1.5a12 12 0 0 0 5.5 5.5L14.5 12l5 2v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.2 2 2 0 0 1 5 3Z"/></svg>
+        اتصل بينا
+      </a>
+    </div>
+    <p class="area" id="areaLine"></p>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-brand" id="ftrBrand">مسار ماركت</div>
+  <p class="ftr-line" id="ftrLine"></p>
+  <p class="ftr-small">الأسعار بالجنيه المصري — الدفع عند الاستلام.</p>
+  <p class="ftr-small"><a href="admin.html" style="color:inherit;text-decoration:underline;opacity:.75">إدارة المتجر</a></p>
+</footer>
+
+<!-- ===== شريط السلة السفلي ===== -->
+<div class="cartbar" id="cartbar" hidden>
+  <button id="cartbarBtn">
+    <span class="cb-right">عرض السلة <b id="cbCount">0</b></span>
+    <span class="cb-left" id="cbTotal">0 ج.م</span>
+  </button>
+</div>
+
+<!-- ===== السلة ===== -->
+<div class="backdrop" id="backdrop"></div>
+<!-- ===== قايمة منتجات العرض ===== -->
+<div class="osheet" id="offerSheet" hidden aria-hidden="true">
+  <div class="osheet-bg" data-sheet-close></div>
+  <div class="osheet-card" role="dialog" aria-modal="true" aria-labelledby="osheetTitle">
+    <div class="osheet-top">
+      <h3 id="osheetTitle">العرض</h3>
+      <button class="x" data-sheet-close aria-label="قفل">&times;</button>
+    </div>
+    <div class="osheet-sub" id="osheetSub"></div>
+    <ul class="osheet-list" id="osheetList"></ul>
+    <div class="osheet-foot">
+      <button class="btn btn-dark big" id="osheetAdd">أضيفهم للسلة</button>
+      <p class="osheet-note" id="osheetNote" hidden></p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== صفحة المنتج (بتتفتح من لينك المشاركة) ===== -->
+<div class="osheet" id="bookSheet" hidden aria-hidden="true">
+  <div class="osheet-bg" data-book-close></div>
+  <div class="osheet-card" role="dialog" aria-modal="true" aria-labelledby="bsTitle">
+    <div class="osheet-top">
+      <h3 id="bsTitle">المنتج</h3>
+      <button class="x" data-book-close aria-label="قفل">&times;</button>
+    </div>
+    <div class="osheet-list bs-list" id="bsBody"></div>
+    <div class="osheet-foot" id="bsFoot"></div>
+  </div>
+</div>
+
+<!-- ===== مشاركة المنتج ===== -->
+<div class="osheet" id="shareSheet" hidden aria-hidden="true">
+  <div class="osheet-bg" data-share-close></div>
+  <div class="osheet-card" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <div class="osheet-top">
+      <h3 id="shareTitle">شارك المنتج</h3>
+      <button class="x" data-share-close aria-label="قفل">&times;</button>
+    </div>
+    <div class="share-body" id="shareBody"></div>
+  </div>
+</div>
+
+<!-- ===== قائمة قراءة (قسم من الشيت) ===== -->
+<div class="osheet" id="listSheet" hidden aria-hidden="true">
+  <div class="osheet-bg" data-list-close></div>
+  <div class="osheet-card" role="dialog" aria-modal="true" aria-labelledby="listTitle">
+    <div class="osheet-top">
+      <h3 id="listTitle">القسم</h3>
+      <button class="x" data-list-close aria-label="قفل">&times;</button>
+    </div>
+    <div class="osheet-sub" id="listSub"></div>
+    <ul class="osheet-list" id="listBody"></ul>
+    <div class="osheet-foot">
+      <button class="btn btn-dark big" id="listShowAll">اعرضهم في الصفحة</button>
+    </div>
+  </div>
+</div>
+
+<aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+  <div class="cart-top">
+    <h2 id="cartTitle">سلة الطلبات</h2>
+    <span class="save-pill" id="savePill" hidden></span>
+    <button class="x" id="cartClose" aria-label="قفل السلة">&times;</button>
+  </div>
+
+  <div class="cart-body" id="cartBody">
+    <div class="cart-empty" id="cartEmpty">
+      <p>السلة فاضية لحد دلوقتي.</p>
+      <button class="btn btn-dark" id="cartShop">اختار منتجات</button>
+    </div>
+    <ul class="cart-list" id="cartList"></ul>
+
+    <!-- بيانات العميل (بتتحرك مع السكرول) -->
+    <div class="cart-form" id="cartForm" hidden>
+      <div class="field" id="govField" hidden>
+        <label for="fGov">المحافظة <span class="opt">(بتحدد سعر الشحن)</span></label>
+        <select id="fGov" autocomplete="address-level1"><option value="">اختار المحافظة</option></select>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="fName">الاسم</label><input id="fName" type="text" placeholder="اسمك" autocomplete="name"></div>
+        <div class="field"><label for="fPhone">رقم الموبايل</label><input id="fPhone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel"></div>
+      </div>
+      <div class="field"><label for="fEmail">إيميل <span class="opt">(اختياري — نبعتلك عليه حالة الطلب)</span></label><input id="fEmail" type="email" inputmode="email" placeholder="you@example.com" autocomplete="email"></div>
+      <div class="field"><label for="fAddr">العنوان بالتفصيل</label><textarea id="fAddr" rows="2" placeholder="المحافظة، المدينة، الشارع، علامة مميزة"></textarea></div>
+      <div class="field"><label for="fNote">ملاحظات <span class="opt">(اختياري)</span></label><input id="fNote" type="text" placeholder="مثلاً: كلمني قبل التسليم"></div>
+    </div>
+  </div>
+
+  <div class="cart-foot" id="cartFoot" hidden>
+    <p class="form-err" id="formErr" hidden></p>
+    <p class="cart-nudge" id="cartNudge" hidden></p>
+    <div class="bundle-lines" id="bundleLines" hidden></div>
+    <div class="cart-alert" id="cartAlert" hidden>
+      <strong class="ca-title" id="cartAlertTitle">في تغيير في السلة</strong>
+      <ul class="ca-list" id="cartAlertList"></ul>
+    </div>
+    <div class="coupon" id="couponBox">
+      <div class="coupon-line">
+        <input id="couponInput" type="text" placeholder="كود الخصم" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="كود الخصم">
+        <button type="button" class="coupon-btn" id="couponBtn">تطبيق</button>
+      </div>
+      <p class="coupon-msg" id="couponMsg" hidden></p>
+    </div>
+    <div class="sum">
+      <div class="sum-head">ملخص الطلب</div>
+      <div class="sum-row"><span>عدد القطع</span><b id="cartCount">0</b></div>
+      <div class="sum-row"><span>إجمالي المنتجات</span><b id="cartSub">0 ج.م</b></div>
+      <div class="sum-row coupon-sum" id="couponSumRow" hidden><span>خصم الكوبون <i id="couponSumCode"></i></span><b id="cartCoupon">0 ج.م</b></div>
+      <div class="sum-row" id="shipRow"><span>الشحن</span><b id="cartShip">—</b></div>
+      <div class="sum-row save-row" id="saveRow" hidden><span>وفّرت</span><b id="cartSave">0 ج.م</b></div>
+      <div class="total-row"><span>الإجمالي</span><b id="cartTotal">0 ج.م</b></div>
+    </div>
+    <p class="ship-note" id="shipNote">مصاريف الشحن بتتحدد حسب المحافظة وبتتأكد معاك على واتساب.</p>
+    <p class="order-no" id="orderNo" hidden></p>
+    <button class="btn btn-wa big" id="confirmBtn">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.9.52 3.68 1.44 5.2L2 22l5.1-1.6a9.8 9.8 0 0 0 4.94 1.34h.01c5.44 0 9.84-4.4 9.84-9.84C21.89 6.4 17.49 2 12.04 2Zm5.76 13.9c-.24.68-1.4 1.3-1.93 1.35-.5.05-.98.22-3.36-.7-2.86-1.12-4.68-4.05-4.82-4.24-.14-.2-1.15-1.53-1.15-2.92 0-1.39.73-2.07 1-2.35.26-.29.57-.36.77-.36l.55.01c.18 0 .42-.07.65.5.24.57.82 1.99.9 2.13.07.15.12.32.02.51-.1.2-.15.32-.3.49-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2 1.11.99 2.05 1.3 2.34 1.44.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.2-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.13.07.73-.17 1.41Z"/></svg>
+      تأكيد الأوردر على واتساب
+    </button>
+    <p class="wa-note">هيتفتح واتساب برسالة فيها الملخص ده — راجعها قبل ما تبعتها.</p>
+    <div class="cart-actions">
+      <button class="btn btn-copy" id="printBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3.8h10V8"/><rect x="3.2" y="8" width="17.6" height="8.2" rx="2"/><path d="M7 13h10v7H7z"/></svg>
+        طباعة الفاتورة
+      </button>
+      <button class="btn btn-copy" id="copyBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.4"/><path d="M15 6.5V5.4A2.4 2.4 0 0 0 12.6 3H5.4A2.4 2.4 0 0 0 3 5.4v7.2A2.4 2.4 0 0 0 5.4 15h1.1"/></svg>
+        نسخ الطلب
+      </button>
+    </div>
+  </div>
+</aside>
+
+<div class="invoice" id="invoice" aria-hidden="true"></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/config.js?v=20261230b"></script>
+<script src="data/settings.js?v=20261230b"></script>
+<script src="data/offers.js?v=20261230b"></script>
+<script src="data/products.js?v=20261230b"></script>
+<script src="assets/app.js?v=20261230b"></script>
+<script src="assets/v2.js?v=1"></script>
+</body>
+</html>
+
