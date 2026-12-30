@@ -399,3 +399,7 @@ body{
   .cart-body{padding:16px 18px 10px}
   .cart-top{padding:20px 20px 14px}
 }
+
+@media (min-width:900px){
+  .cart{margin-inline:0; inset-inline-start:auto; inset-inline-end:0}
+}
