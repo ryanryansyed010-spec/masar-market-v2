@@ -409,17 +409,15 @@ body{
 
 @media (min-width:900px){
   .cart{
-    inset-inline:auto; inset-inline-end:0; top:0; bottom:0;
-    width:440px; max-width:92vw; max-height:100vh;
+    margin:0; width:440px; max-width:92vw;
+    top:0; bottom:0;
+    left:auto; right:0;
+    height:100dvh; max-height:100dvh;
     border-radius:26px 0 0 26px;
-    transform:translateX(102%);
+    transform:translateX(103%);
     box-shadow:-24px 0 60px rgba(0,0,0,.28);
   }
   .cart.open{transform:translateX(0)}
   .cart-body{padding:16px 18px 10px}
   .cart-top{padding:20px 20px 14px}
-}
-
-@media (min-width:900px){
-  .cart{margin-inline:0; inset-inline-start:auto; inset-inline-end:0}
 }
