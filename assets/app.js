@@ -2817,7 +2817,7 @@
         if (state.byId[bid]) { setTimeout(function () { openBook(bid); }, 80); }
       }
 
-      // معاينة للسكرين شوت: index.html?preview=cart&n=3&fill=1&pick=pricey
+      // معاينة للسكرين شوت: index.html?preview=cart&n=3&pick=pricey
       if (/[?&]preview=cart/.test(location.search) && books.length > 2) {
         var pn = parseInt((location.search.match(/[?&]n=(\d+)/) || [])[1], 10);
         if (!pn || pn < 1) { pn = 3; }
@@ -2833,11 +2833,6 @@
         }
         saveCart();
         syncUI();
-        if (/[?&]fill=1/.test(location.search)) {
-          $("#fName").value = "ريان سيد";
-          $("#fPhone").value = "01017382723";
-          $("#fAddr").value = "بني سويف، شارع أحمد عرابي، عمارة ٥ الدور التاني";
-        }
         var gq = (location.search.match(/[?&]gov=([^&#]+)/) || [])[1];
         if (gq) { setGov(decodeURIComponent(gq)); renderCart(); }
         openCart();
